@@ -1,0 +1,5 @@
+POUSADA CENTRAL JR — Netlify, sem variáveis obrigatórias
+Senha inicial administrativa: CentralJR2026 (conhecida; não é adequada para produção pública sem alteração).
+Extraia o ZIP e publique o projeto completo por Git conectado ao Netlify ou CLI: npm install; npx netlify-cli login; npx netlify-cli init (ou link); npx netlify-cli deploy --build --prod.
+Não publique somente public nem use upload estático: o servidor precisa ser implantado. O segredo de sessão é criado automaticamente no Netlify Blobs e persistido. Nenhuma variável é obrigatória. Para produção, é possível substituir a senha inicial com JR_ADMIN_PASSWORD (opcional); não divulgue o código privado.
+Diárias desconhecidas ficam sob consulta; reservas podem ser solicitadas e o administrador informa o valor recebido ao confirmar. Pode cadastrar diárias pelo painel. Pendências não bloqueiam quartos. Dados existentes no mesmo site/store são preservados. Teste cadastro, login, reserva, confirmação, concorrência e WhatsApp antes de uso público. Não há recuperação de senha automática. Relatórios por impressão PDF. Não há implantação ou teste remoto realizado neste pacote.
